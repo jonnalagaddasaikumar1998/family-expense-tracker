@@ -47,7 +47,7 @@ function renderExpenses() {
 }
 
 form.addEventListener("submit", event => {
-  event.preventEventDefault();
+  event.preventDefault();
 
   expenses.push({
     id: crypto.randomUUID(),
